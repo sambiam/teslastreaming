@@ -5,5 +5,7 @@
   "dependencies": ["mqtt"],
   "iot_class": "local_push",
   "version": "0.1.0",
-  "documentation": "https://example.com/tesla_fleet_telemetry"
+  "documentation": "https://example.com/tesla_fleet_telemetry",
+  "codeowners": ["@example"],
+  "requirements": []
 }

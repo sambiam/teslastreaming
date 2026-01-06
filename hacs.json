@@ -1,0 +1,6 @@
+{
+  "name": "Tesla Fleet Telemetry (MQTT)",
+  "content_in_root": false,
+  "domains": ["tesla_fleet_telemetry"],
+  "country": "ALL"
+}

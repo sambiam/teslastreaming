@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tesla Fleet Telemetry (MQTT)",
+        "description": "Subscribe to the Fleet Telemetry MQTT datastore.",
+        "data": {
+          "mqtt_topic_base": "MQTT topic base",
+          "vins": "VINs (comma or newline separated)",
+          "friendly_name_template": "Friendly name template",
+          "expire_after_seconds": "Expire after seconds",
+          "metric_allowlist": "Metric allowlist (optional)",
+          "metric_blocklist": "Metric blocklist (optional)",
+          "max_dynamic_metrics_per_vin": "Max dynamic metrics per VIN",
+          "link_to_tesla_fleet_devices": "Link devices to official tesla_fleet",
+          "debug_topic_dump": "Enable debug topic dump logs"
+        }
+      }
+    },
+    "error": {
+      "vins_required": "Enter at least one VIN.",
+      "expire_after_invalid": "Expire after seconds must be positive.",
+      "max_metrics_invalid": "Max dynamic metrics per VIN must be positive."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tesla Fleet Telemetry options",
+        "description": "Adjust telemetry handling.",
+        "data": {
+          "mqtt_topic_base": "MQTT topic base",
+          "vins": "VINs (comma or newline separated)",
+          "friendly_name_template": "Friendly name template",
+          "expire_after_seconds": "Expire after seconds",
+          "metric_allowlist": "Metric allowlist (optional)",
+          "metric_blocklist": "Metric blocklist (optional)",
+          "max_dynamic_metrics_per_vin": "Max dynamic metrics per VIN",
+          "link_to_tesla_fleet_devices": "Link devices to official tesla_fleet",
+          "debug_topic_dump": "Enable debug topic dump logs"
+        }
+      }
+    }
+  }
+}
